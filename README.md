@@ -45,3 +45,7 @@ Para comprobar que reescribir tus propios PDF no cambia ningún píxel:
 ```bash
 PDF_CORPUS=/ruta/a/tus/pdf swift test
 ```
+
+## Licencia
+
+[MIT](LICENSE)
